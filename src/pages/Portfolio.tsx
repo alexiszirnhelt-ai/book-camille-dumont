@@ -51,17 +51,17 @@ const SECTIONS = [
 
 export default function Portfolio() {
   return (
-    <section className="min-h-screen px-16 pt-32 pb-16">
+    <section className="min-h-screen px-6 pt-24 lg:px-16 lg:pt-32 pb-16">
       <SectionLabel>Portfolio</SectionLabel>
-      <h1 className="font-serif text-6xl mt-6 mb-16">
+      <h1 className="font-serif text-4xl lg:text-6xl mt-6 mb-16">
         Sélection <span className="italic">2024–2026</span>
       </h1>
 
-      <div className="space-y-24">
+      <div className="space-y-16 lg:space-y-24">
         {SECTIONS.map((section, i) => (
           <div key={section.title}>
             {/* titre de la section */}
-            <h2 className="flex items-baseline gap-4 font-serif text-3xl border-b border-ivory/10 pb-4">
+            <h2 className="flex items-baseline gap-4 font-serif text-2xl lg:text-3xl border-b border-ivory/10 pb-4">
               <span className="text-gold text-sm tracking-widest">
                 {String(i + 1).padStart(2, "0")}
               </span>
@@ -69,7 +69,7 @@ export default function Portfolio() {
             </h2>
 
             {/* grille de photos de CETTE section */}
-            <div className="grid grid-cols-5 gap-4 mt-6">
+            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 mt-6">
               {section.photos.map((id) => (
                 <img
                   key={id}
