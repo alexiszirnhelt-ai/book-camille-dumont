@@ -3,25 +3,26 @@ const COVER_PHOTO =
 
 export default function Cover() {
   return (
-    <section className="grid min-h-screen grid-cols-[45%_55%]">
+    <section className="grid min-h-screen grid-cols-1 lg:grid-cols-[45%_55%]">
       <div className="relative">
         <img
           src={COVER_PHOTO}
           alt="Camille Dumont"
-          className="h-screen w-full object-cover"
+          className="h-[55vh] w-full object-cover lg:h-screen"
         />
-        <div className="absolute inset-0 bg-linear-to-r from-transparent via-transparent to-charcoal pointer-events-none" />
+        {/* le fondu : vers le bas sur mobile (empilé), vers la droite sur desktop */}
+        <div className="absolute inset-0 bg-linear-to-b lg:bg-linear-to-r from-transparent via-transparent to-charcoal pointer-events-none" />
       </div>
 
       {/* DROITE — identité éditoriale */}
-      <div className="relative flex flex-col px-16">
+      <div className="relative flex flex-col px-6 lg:px-16">
         {/* Zone centrale : label + nom + ville/saison */}
         <div className="flex flex-1 flex-col justify-center space-y-6">
           <p className="text-gold uppercase tracking-[0.25em] text-sm">
             Nouveau visage
           </p>
-          <h1 className="font-serif text-8xl leading-none">
-            Camille <span className="bloc italic text-gold">Dumont</span>
+          <h1 className="font-serif text-5xl md:text-7xl lg:text-8xl leading-none">
+            Camille <span className="block italic text-gold">Dumont</span>
           </h1>
           <p className="text-ivory/50 uppercase tracking-widest text-xs">
             Paris · Barcelone · Saison 2026

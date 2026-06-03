@@ -14,13 +14,13 @@ const LINKS = ["Instagram", "Models.com", "IMDb"];
 
 export default function Contact() {
   return (
-    <section className="min-h-screen px-16 pt-32 pb-16">
-      <div className="grid grid-cols-2">
+    <section className="min-h-screen px-6 pt-24 lg:px-16 lg:pt-32 pb-16">
+      <div className="grid grid-cols-1 gap-12 lg:grid-cols-2 lg:gap-0">
         {/* GAUCHE — Agence */}
-        <div className="pr-16 space-y-8">
+        <div className="lg:pr-16 space-y-8">
           <SectionLabel>Agence</SectionLabel>
 
-          <h2 className="font-serif text-7xl leading-none">
+          <h2 className="font-serif text-5xl lg:text-7xl leading-none">
             Lumière <span className="block italic">Paris</span>
           </h2>
 
@@ -55,10 +55,10 @@ export default function Contact() {
         </div>
 
         {/* DROITE — Modèle */}
-        <div className="pl-16 border-l border-ivory/15 space-y-8">
+        <div className="border-t border-ivory/15 pt-8 lg:border-t-0 lg:border-l lg:pl-16 lg:pt-0 space-y-8">
           <SectionLabel>Modèle</SectionLabel>
 
-          <h2 className="font-serif text-7xl leading-none">
+          <h2 className="font-serif text-5xl lg:text-7xl leading-none">
             Camille <span className="block italic">Dumont</span>
           </h2>
 
@@ -81,7 +81,7 @@ export default function Contact() {
           </InfoBlock>
 
           <InfoBlock label="Clients récents">
-            <div className="grid grid-cols-3 gap-x-8 gap-y-2">
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-8 gap-y-2">
               {CLIENTS.map((client) => (
                 <span key={client}>{client}</span>
               ))}

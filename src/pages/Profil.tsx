@@ -23,18 +23,16 @@ const EXPERIENCE = [
   "Lookbook",
 ];
 
-// ... les const ci-dessus ...
-
 export default function Profil() {
   return (
-    <section className="min-h-screen px-16 pt-32 pb-16">
-      <div className="grid grid-cols-[40%_60%] gap-16">
+    <section className="min-h-screen px-6 pt-24 lg:px-16 lg:pt-32 pb-16">
+      <div className="grid grid-cols-1 lg:grid-cols-[40%_60%] gap-10 lg:gap-16">
         {/* GAUCHE — portrait + légende */}
         <div className="flex flex-col items-end">
           <img
             src={PORTRAIT}
             alt="Camille Dumont"
-            className="w-2/3 aspect-3/4 object-cover"
+            className="w-full lg:w-2/3 aspect-3/4 object-cover"
           />
           <p className="mt-4 font-serif italic text-sm text-ivory/40">
             Photo : John Doe · Studio Lumière, Paris, Mars 2026
@@ -44,7 +42,7 @@ export default function Profil() {
         {/* DROITE — la fiche */}
         <div>
           <SectionLabel>Fiche modèle</SectionLabel>
-          <h1 className="font-serif text-6xl my-8">
+          <h1 className="font-serif text-4xl lg:text-6xl my-8">
             Camille <span className="italic">Dumont</span>
           </h1>
           <div className="mt-12 max-w-lg">
