@@ -13,7 +13,7 @@ function App() {
     <div className="min-h-screen">
       <Navbar current={current} onNavigate={setCurrent} />
 
-      <main>
+      <main key={current} className="animate-page-in">
         {current === "cover" && <Cover />}
         {current === "profil" && <Profil />}
         {current === "portfolio" && <Portfolio />}
