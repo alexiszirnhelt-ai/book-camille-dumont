@@ -6,8 +6,6 @@ type NavbarProps = {
 };
 
 export default function Navbar({ current, onNavigate }: NavbarProps) {
-  const index = PAGES.findIndex((page) => page.id === current);
-
   return (
     <nav className="fixed top-0 inset-x-0 z-10 flex items-center justify-center md:justify-between px-6 lg:px-16 py-6">
       {/* marque — masquée sur mobile */}
@@ -32,11 +30,6 @@ export default function Navbar({ current, onNavigate }: NavbarProps) {
           </button>
         ))}
       </div>
-
-      {/* compteur de pages — masqué sur mobile */}
-      <span className="hidden md:block text-xs tabular-nums tracking-widest text-ivory/50">
-        {String(index + 1).padStart(2, "0")} / {String(PAGES.length).padStart(2, "0")}
-      </span>
     </nav>
   );
 }
